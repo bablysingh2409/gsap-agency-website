@@ -40,25 +40,25 @@ export default function Navbar() {
         <div className="hidden md:flex space-x-8">
           <button
             onClick={() => scrollToSection("hero")}
-            className="text-gray-400 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
+            className="text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
           >
             Home
           </button>
           <button
             onClick={() => scrollToSection("services")}
-            className="text-gray-400 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
+            className="text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
           >
             Services
           </button>
           <button
             onClick={() => scrollToSection("values")}
-            className="text-gray-400 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
+            className="text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
           >
             Values
           </button>
           <button
             onClick={() => scrollToSection("contact")}
-            className="text-gray-400 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
+            className="text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
           >
             Contact
           </button>
