@@ -113,7 +113,6 @@ export default function Values() {
               ref={(el) => (valuesRef.current[i] = el)}
               className="group relative overflow-hidden p-8 bg-white dark:bg-gray-800 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
             >
-              {/* Background gradient on hover */}
               <div
                 className={`absolute inset-0 bg-gradient-to-br ${value.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`}
               ></div>
