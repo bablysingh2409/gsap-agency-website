@@ -4,7 +4,6 @@ import Navbar from "@/components/navbar";
 import Services from "@/components/services";
 import Values from "@/components/values";
 
-
 export default function Home() {
   return (
     <main className="min-h-screen bg-white dark:bg-gray-900">
@@ -16,11 +15,9 @@ export default function Home() {
 
       <footer className="bg-gray-900 text-white py-8">
         <div className="container mx-auto px-4 text-center">
-          <p className="text-gray-400">
-           Modern Web Solutions.
-          </p>
+          <p className="text-gray-400">Modern Web Solutions.</p>
         </div>
       </footer>
     </main>
-  )
+  );
 }
